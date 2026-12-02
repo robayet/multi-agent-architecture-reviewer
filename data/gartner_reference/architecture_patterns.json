@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "description": "Architecture patterns configuration for Gartner reference analysis",
+    "last_updated": "2025-01-26",
+    "source": "Gartner research and industry best practices"
+  },
+  "patterns": {
+    "enterprise_integration": [
+      "enterprise service bus",
+      "api management",
+      "message queuing",
+      "event streaming",
+      "data integration",
+      "workflow orchestration"
+    ],
+    "data_architecture": [
+      "data lake",
+      "data warehouse",
+      "data mesh",
+      "real-time analytics",
+      "data governance",
+      "master data management"
+    ],
+    "security_architecture": [
+      "zero trust",
+      "identity management",
+      "multi-factor authentication",
+      "encryption",
+      "security monitoring",
+      "threat detection"
+    ],
+    "digital_platform": [
+      "digital experience platform",
+      "content management",
+      "customer data platform",
+      "marketing automation",
+      "e-commerce platform",
+      "mobile backend"
+    ],
+    "performance_patterns": [
+      "caching",
+      "load balancing",
+      "auto-scaling",
+      "performance monitoring",
+      "optimization",
+      "throughput management"
+    ],
+    "governance_patterns": [
+      "policy management",
+      "compliance monitoring",
+      "audit trails",
+      "access control",
+      "data governance",
+      "regulatory compliance"
+    ],
+    "automation_patterns": [
+      "workflow automation",
+      "deployment automation",
+      "testing automation",
+      "monitoring automation",
+      "orchestration",
+      "ci/cd pipelines"
+    ]
+  }
+}
